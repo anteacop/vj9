@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<title>Umjetnost u Zagrebu</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f7f6;
+    text-align: center;
+    padding: 50px;
+}
+
+h1 {
+    color: #2c3e50;
+}
+
+
+p {
+    max-width: 600px;
+    margin: 0 auto 40px auto;
+    color: #34495e;
+    line-height: 1.5;
+}
+
+
+#tema {
+    margin: 0 auto;
+    width: 200px;
+    height: 200px;
+    position: relative;
+}
+
+
+#tema .okvir.izdvojeno {
+    width: 50px;
+    height: 50px;
+    background-color: #e74c3c;
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    animation: a1 4s linear infinite alternate 1s forwards;
+}
+
+
+#tema .okvir.izdvojeno + .okvir {
+    width: 50px;
+    height: 50px;
+    background-color: #3498db;
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    animation: a2 3s ease-in-out infinite alternate 0s forwards;
+}
+
+
+@keyframes a1 {
+  0% { top:0px; left:0px; background-color: #e74c3c; }
+  50% { top:80px; left:120px; background-color: #f1c40f; }
+  100% { top:0px; left:0px; background-color: #e74c3c; }
+}
+
+
+@keyframes a2 {
+  0% { top:0px; left:0px; background-color: #3498db; }
+  50% { top:60px; left:100px; background-color: #2ecc71; }
+  100% { top:0px; left:0px; background-color: #3498db; }
+}
+
+
+@-webkit-keyframes a1 { 0% { top:0px; left:0px; background-color: #e74c3c; } 50% { top:80px; left:120px; background-color: #f1c40f; } 100% { top:0px; left:0px; background-color: #e74c3c; } }
+@-webkit-keyframes a2 { 0% { top:0px; left:0px; background-color: #3498db; } 50% { top:60px; left:100px; background-color: #2ecc71; } 100% { top:0px; left:0px; background-color: #3498db; } }
+</style>
+</head>
+<body>
+
+<h1>Koji koncerti će se održati u Zagrebu u 2026. godini?</h1>
+<p>Marilyn Manson - Arena Zagreb, 16. srpnja 2026.<br>
+Eros Ramazzotti - Arena Zagreb, 28. travnja 2026. <br>
+Sting - Arena Zagreb, 17. lipnja 2026.</p>
+
+<div id="tema">
+  <div class="okvir izdvojeno"></div>
+  <div class="okvir"></div>
+</div>
+
+</body>
+</html>
